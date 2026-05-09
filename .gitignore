@@ -1,3 +1,9 @@
 /chembl_activity_subset_03.parquet
 /chembl_ml_dataset_03.parquet
 /df_after_eda_before_fe.parquet
+/.vscode
+/.venv
+/.ipython
+/.jupyter
+__pycache__/
+*.pyc
